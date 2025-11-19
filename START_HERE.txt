@@ -1,0 +1,81 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                     SAFARI SESSION VIEWER                                ║
+║                  Your Windows & Tabs at a Glance                         ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+You're running Safari 26.0.1, which requires Xcode to install extensions.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 FASTEST WAY TO GET STARTED (5 minutes):
+
+   Use Chrome or Edge - NO downloads required!
+
+   1. Open Chrome → chrome://extensions/
+      (or Edge → edge://extensions/)
+
+   2. Enable "Developer mode" (toggle switch)
+
+   3. Click "Load unpacked"
+
+   4. Select folder: Chrome_Session_Viewer
+
+   5. Click the extension icon → "Show Windows Sessions"
+
+   ✅ That's it! Works immediately.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🍎 FOR SAFARI (Requires 13GB Xcode download):
+
+   Step 1: Install Xcode
+   ---------------------
+   Run: ./install-xcode.sh
+
+   This will:
+   - Check if Xcode is installed
+   - Open App Store if not
+   - Configure Xcode automatically
+
+   Step 2: Convert Extension
+   --------------------------
+   After Xcode installs, the script will convert the extension.
+
+   Step 3: Build & Run
+   --------------------
+   - Xcode will open the project
+   - Click "Run" (or Cmd+R)
+   - Enable in Safari Preferences > Extensions
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 WHAT'S IN THIS FOLDER:
+
+   Chrome_Session_Viewer/            ← Ready to use in Chrome/Edge
+   Safari_Session_Viewer.safariextension/  ← For Safari (needs Xcode)
+   
+   README.md                         ← Full documentation
+   QUICK_START.md                    ← Detailed installation guide
+   install-xcode.sh                  ← Xcode installer helper
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ FEATURES:
+
+   ✓ See all browser windows and tabs in one view
+   ✓ Automatic screenshot previews for every tab
+   ✓ Click any tab to instantly switch to it
+   ✓ Keyboard shortcut: Cmd+Shift+S (or Ctrl+Shift+S)
+   ✓ Refresh button to update the view
+   ✓ Complete privacy - all data stored locally
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 RECOMMENDATION:
+
+   Try Chrome/Edge first to test the extension before committing to
+   the 13GB Xcode download. The functionality is identical!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Need help? See README.md or Chrome_Session_Viewer/README.md

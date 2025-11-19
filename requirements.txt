@@ -1,0 +1,12 @@
+# Core dependencies (optional - for PDF generation)
+weasyprint>=60.0
+markdown>=3.5.0
+
+# Note: The main functionality works without these dependencies.
+# They are only needed if you want to generate PDF output.
+#
+# To install:
+#   pip install -r requirements.txt
+#
+# For basic Markdown output only:
+#   No pip packages required!

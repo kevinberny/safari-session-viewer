@@ -1,0 +1,25 @@
+CHROME/EDGE SESSION VIEWER - QUICK INSTALL
+==========================================
+
+CHROME:
+-------
+1. Open: chrome://extensions/
+2. Enable "Developer mode" (top-right toggle)
+3. Click "Load unpacked"
+4. Select this folder: Chrome_Session_Viewer
+5. Done!
+
+EDGE:
+-----
+1. Open: edge://extensions/
+2. Enable "Developer mode" (left-side toggle)
+3. Click "Load unpacked"
+4. Select this folder: Chrome_Session_Viewer
+5. Done!
+
+USAGE:
+------
+- Click extension icon → "Show Windows Sessions"
+- Or press: Ctrl+Shift+S (Windows) / Cmd+Shift+S (Mac)
+
+See README.md for full documentation.

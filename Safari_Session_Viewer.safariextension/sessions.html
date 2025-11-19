@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safari Session Viewer</title>
+  <link rel="stylesheet" href="sessions.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Safari Session Viewer</h1>
+    <p class="subtitle" id="subtitle">All open windows and tabs</p>
+    <button id="checkQuotaBtn" class="refresh-btn" style="background: purple; margin-right: 10px;">Check Storage Quota</button>
+    <button id="clearStorageBtn" class="refresh-btn" style="background: red; margin-right: 10px;">Clear All Storage</button>
+    <button id="captureWindow2Btn" class="refresh-btn" style="background: green; margin-right: 10px;">Capture Window 2 Only</button>
+    <button id="refreshBtn" class="refresh-btn">Reload View</button>
+  </div>
+
+  <div id="container" class="container"></div>
+
+  <script src="sessions.js"></script>
+</body>
+</html>

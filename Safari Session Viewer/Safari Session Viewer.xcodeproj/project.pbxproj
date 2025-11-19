@@ -1,0 +1,637 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8FF6C6C62EA9561700E1BD79 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FF6C6C52EA9561700E1BD79 /* AppDelegate.swift */; };
+		8FF6C6CA2EA9561700E1BD79 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6C82EA9561700E1BD79 /* Main.html */; };
+		8FF6C6CC2EA9561700E1BD79 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6CB2EA9561700E1BD79 /* Icon.png */; };
+		8FF6C6CE2EA9561700E1BD79 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6CD2EA9561700E1BD79 /* Style.css */; };
+		8FF6C6D02EA9561700E1BD79 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6CF2EA9561700E1BD79 /* Script.js */; };
+		8FF6C6D22EA9561700E1BD79 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FF6C6D12EA9561700E1BD79 /* ViewController.swift */; };
+		8FF6C6D52EA9561700E1BD79 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6D32EA9561700E1BD79 /* Main.storyboard */; };
+		8FF6C6D72EA9561800E1BD79 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6D62EA9561800E1BD79 /* Assets.xcassets */; };
+		8FF6C6DE2EA9561800E1BD79 /* Safari Session Viewer Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8FF6C6DD2EA9561800E1BD79 /* Safari Session Viewer Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8FF6C6E32EA9561800E1BD79 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FF6C6E22EA9561800E1BD79 /* SafariWebExtensionHandler.swift */; };
+		8FF6C6FA2EA9561900E1BD79 /* convert-to-safari.sh in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6EF2EA9561900E1BD79 /* convert-to-safari.sh */; };
+		8FF6C6FB2EA9561900E1BD79 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6F02EA9561900E1BD79 /* popup.js */; };
+		8FF6C6FC2EA9561900E1BD79 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6F12EA9561900E1BD79 /* background.js */; };
+		8FF6C6FD2EA9561900E1BD79 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6F22EA9561900E1BD79 /* popup.html */; };
+		8FF6C6FE2EA9561900E1BD79 /* sessions.js in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6F32EA9561900E1BD79 /* sessions.js */; };
+		8FF6C6FF2EA9561900E1BD79 /* icon.svg in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6F42EA9561900E1BD79 /* icon.svg */; };
+		8FF6C7002EA9561900E1BD79 /* sessions.css in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6F52EA9561900E1BD79 /* sessions.css */; };
+		8FF6C7012EA9561900E1BD79 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6F62EA9561900E1BD79 /* README.md */; };
+		8FF6C7022EA9561900E1BD79 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6F72EA9561900E1BD79 /* icons */; };
+		8FF6C7032EA9561900E1BD79 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6F82EA9561900E1BD79 /* manifest.json */; };
+		8FF6C7042EA9561900E1BD79 /* sessions.html in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C6F92EA9561900E1BD79 /* sessions.html */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8FF6C6DF2EA9561800E1BD79 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8FF6C6BA2EA9561700E1BD79 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FF6C6DC2EA9561800E1BD79;
+			remoteInfo = "Safari Session Viewer Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8FF6C6EA2EA9561800E1BD79 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8FF6C6DE2EA9561800E1BD79 /* Safari Session Viewer Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		8FF6C6C22EA9561700E1BD79 /* Safari Session Viewer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Safari Session Viewer.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FF6C6C52EA9561700E1BD79 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		8FF6C6C92EA9561700E1BD79 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		8FF6C6CB2EA9561700E1BD79 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		8FF6C6CD2EA9561700E1BD79 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		8FF6C6CF2EA9561700E1BD79 /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		8FF6C6D12EA9561700E1BD79 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		8FF6C6D42EA9561700E1BD79 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		8FF6C6D62EA9561800E1BD79 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8FF6C6D82EA9561800E1BD79 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8FF6C6DD2EA9561800E1BD79 /* Safari Session Viewer Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Safari Session Viewer Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FF6C6E22EA9561800E1BD79 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		8FF6C6E42EA9561800E1BD79 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8FF6C6EF2EA9561900E1BD79 /* convert-to-safari.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; name = "convert-to-safari.sh"; path = "../../Safari_Session_Viewer.safariextension/convert-to-safari.sh"; sourceTree = "<group>"; };
+		8FF6C6F02EA9561900E1BD79 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = popup.js; path = ../../Safari_Session_Viewer.safariextension/popup.js; sourceTree = "<group>"; };
+		8FF6C6F12EA9561900E1BD79 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = ../../Safari_Session_Viewer.safariextension/background.js; sourceTree = "<group>"; };
+		8FF6C6F22EA9561900E1BD79 /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = popup.html; path = ../../Safari_Session_Viewer.safariextension/popup.html; sourceTree = "<group>"; };
+		8FF6C6F32EA9561900E1BD79 /* sessions.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = sessions.js; path = ../../Safari_Session_Viewer.safariextension/sessions.js; sourceTree = "<group>"; };
+		8FF6C6F42EA9561900E1BD79 /* icon.svg */ = {isa = PBXFileReference; lastKnownFileType = text; name = icon.svg; path = ../../Safari_Session_Viewer.safariextension/icon.svg; sourceTree = "<group>"; };
+		8FF6C6F52EA9561900E1BD79 /* sessions.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = sessions.css; path = ../../Safari_Session_Viewer.safariextension/sessions.css; sourceTree = "<group>"; };
+		8FF6C6F62EA9561900E1BD79 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../../Safari_Session_Viewer.safariextension/README.md; sourceTree = "<group>"; };
+		8FF6C6F72EA9561900E1BD79 /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = ../../Safari_Session_Viewer.safariextension/icons; sourceTree = "<group>"; };
+		8FF6C6F82EA9561900E1BD79 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = ../../Safari_Session_Viewer.safariextension/manifest.json; sourceTree = "<group>"; };
+		8FF6C6F92EA9561900E1BD79 /* sessions.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = sessions.html; path = ../../Safari_Session_Viewer.safariextension/sessions.html; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8FF6C6BF2EA9561700E1BD79 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FF6C6DA2EA9561800E1BD79 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8FF6C6B92EA9561700E1BD79 = {
+			isa = PBXGroup;
+			children = (
+				8FF6C6C42EA9561700E1BD79 /* Safari Session Viewer */,
+				8FF6C6E12EA9561800E1BD79 /* Safari Session Viewer Extension */,
+				8FF6C6C32EA9561700E1BD79 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8FF6C6C32EA9561700E1BD79 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8FF6C6C22EA9561700E1BD79 /* Safari Session Viewer.app */,
+				8FF6C6DD2EA9561800E1BD79 /* Safari Session Viewer Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8FF6C6C42EA9561700E1BD79 /* Safari Session Viewer */ = {
+			isa = PBXGroup;
+			children = (
+				8FF6C6C52EA9561700E1BD79 /* AppDelegate.swift */,
+				8FF6C6D12EA9561700E1BD79 /* ViewController.swift */,
+				8FF6C6D32EA9561700E1BD79 /* Main.storyboard */,
+				8FF6C6D62EA9561800E1BD79 /* Assets.xcassets */,
+				8FF6C6D82EA9561800E1BD79 /* Info.plist */,
+				8FF6C6C72EA9561700E1BD79 /* Resources */,
+			);
+			path = "Safari Session Viewer";
+			sourceTree = "<group>";
+		};
+		8FF6C6C72EA9561700E1BD79 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8FF6C6C82EA9561700E1BD79 /* Main.html */,
+				8FF6C6CB2EA9561700E1BD79 /* Icon.png */,
+				8FF6C6CD2EA9561700E1BD79 /* Style.css */,
+				8FF6C6CF2EA9561700E1BD79 /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8FF6C6E12EA9561800E1BD79 /* Safari Session Viewer Extension */ = {
+			isa = PBXGroup;
+			children = (
+				8FF6C6EE2EA9561900E1BD79 /* Resources */,
+				8FF6C6E22EA9561800E1BD79 /* SafariWebExtensionHandler.swift */,
+				8FF6C6E42EA9561800E1BD79 /* Info.plist */,
+			);
+			path = "Safari Session Viewer Extension";
+			sourceTree = "<group>";
+		};
+		8FF6C6EE2EA9561900E1BD79 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8FF6C6EF2EA9561900E1BD79 /* convert-to-safari.sh */,
+				8FF6C6F02EA9561900E1BD79 /* popup.js */,
+				8FF6C6F12EA9561900E1BD79 /* background.js */,
+				8FF6C6F22EA9561900E1BD79 /* popup.html */,
+				8FF6C6F32EA9561900E1BD79 /* sessions.js */,
+				8FF6C6F42EA9561900E1BD79 /* icon.svg */,
+				8FF6C6F52EA9561900E1BD79 /* sessions.css */,
+				8FF6C6F62EA9561900E1BD79 /* README.md */,
+				8FF6C6F72EA9561900E1BD79 /* icons */,
+				8FF6C6F82EA9561900E1BD79 /* manifest.json */,
+				8FF6C6F92EA9561900E1BD79 /* sessions.html */,
+			);
+			name = Resources;
+			path = "Safari Session Viewer Extension";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8FF6C6C12EA9561700E1BD79 /* Safari Session Viewer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FF6C6EB2EA9561800E1BD79 /* Build configuration list for PBXNativeTarget "Safari Session Viewer" */;
+			buildPhases = (
+				8FF6C6BE2EA9561700E1BD79 /* Sources */,
+				8FF6C6BF2EA9561700E1BD79 /* Frameworks */,
+				8FF6C6C02EA9561700E1BD79 /* Resources */,
+				8FF6C6EA2EA9561800E1BD79 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8FF6C6E02EA9561800E1BD79 /* PBXTargetDependency */,
+			);
+			name = "Safari Session Viewer";
+			packageProductDependencies = (
+			);
+			productName = "Safari Session Viewer";
+			productReference = 8FF6C6C22EA9561700E1BD79 /* Safari Session Viewer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8FF6C6DC2EA9561800E1BD79 /* Safari Session Viewer Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FF6C6E72EA9561800E1BD79 /* Build configuration list for PBXNativeTarget "Safari Session Viewer Extension" */;
+			buildPhases = (
+				8FF6C6D92EA9561800E1BD79 /* Sources */,
+				8FF6C6DA2EA9561800E1BD79 /* Frameworks */,
+				8FF6C6DB2EA9561800E1BD79 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Safari Session Viewer Extension";
+			packageProductDependencies = (
+			);
+			productName = "Safari Session Viewer Extension";
+			productReference = 8FF6C6DD2EA9561800E1BD79 /* Safari Session Viewer Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8FF6C6BA2EA9561700E1BD79 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					8FF6C6C12EA9561700E1BD79 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					8FF6C6DC2EA9561800E1BD79 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 8FF6C6BD2EA9561700E1BD79 /* Build configuration list for PBXProject "Safari Session Viewer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8FF6C6B92EA9561700E1BD79;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8FF6C6C32EA9561700E1BD79 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8FF6C6C12EA9561700E1BD79 /* Safari Session Viewer */,
+				8FF6C6DC2EA9561800E1BD79 /* Safari Session Viewer Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8FF6C6C02EA9561700E1BD79 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FF6C6CC2EA9561700E1BD79 /* Icon.png in Resources */,
+				8FF6C6D52EA9561700E1BD79 /* Main.storyboard in Resources */,
+				8FF6C6D02EA9561700E1BD79 /* Script.js in Resources */,
+				8FF6C6CA2EA9561700E1BD79 /* Main.html in Resources */,
+				8FF6C6D72EA9561800E1BD79 /* Assets.xcassets in Resources */,
+				8FF6C6CE2EA9561700E1BD79 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FF6C6DB2EA9561800E1BD79 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FF6C6FE2EA9561900E1BD79 /* sessions.js in Resources */,
+				8FF6C6FF2EA9561900E1BD79 /* icon.svg in Resources */,
+				8FF6C7032EA9561900E1BD79 /* manifest.json in Resources */,
+				8FF6C7002EA9561900E1BD79 /* sessions.css in Resources */,
+				8FF6C7022EA9561900E1BD79 /* icons in Resources */,
+				8FF6C6FA2EA9561900E1BD79 /* convert-to-safari.sh in Resources */,
+				8FF6C7042EA9561900E1BD79 /* sessions.html in Resources */,
+				8FF6C6FD2EA9561900E1BD79 /* popup.html in Resources */,
+				8FF6C6FC2EA9561900E1BD79 /* background.js in Resources */,
+				8FF6C7012EA9561900E1BD79 /* README.md in Resources */,
+				8FF6C6FB2EA9561900E1BD79 /* popup.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8FF6C6BE2EA9561700E1BD79 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FF6C6D22EA9561700E1BD79 /* ViewController.swift in Sources */,
+				8FF6C6C62EA9561700E1BD79 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FF6C6D92EA9561800E1BD79 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FF6C6E32EA9561800E1BD79 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8FF6C6E02EA9561800E1BD79 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8FF6C6DC2EA9561800E1BD79 /* Safari Session Viewer Extension */;
+			targetProxy = 8FF6C6DF2EA9561800E1BD79 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		8FF6C6C82EA9561700E1BD79 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8FF6C6C92EA9561700E1BD79 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		8FF6C6D32EA9561700E1BD79 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8FF6C6D42EA9561700E1BD79 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		8FF6C6E52EA9561800E1BD79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8FF6C6E62EA9561800E1BD79 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		8FF6C6E82EA9561800E1BD79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Safari Session Viewer Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Safari Session Viewer Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kevinberny.Safari-Session-Viewer.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8FF6C6E92EA9561800E1BD79 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Safari Session Viewer Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Safari Session Viewer Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kevinberny.Safari-Session-Viewer.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8FF6C6EC2EA9561800E1BD79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Safari Session Viewer/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Safari Session Viewer";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kevinberny.Safari-Session-Viewer";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8FF6C6ED2EA9561800E1BD79 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Safari Session Viewer/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Safari Session Viewer";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kevinberny.Safari-Session-Viewer";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8FF6C6BD2EA9561700E1BD79 /* Build configuration list for PBXProject "Safari Session Viewer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FF6C6E52EA9561800E1BD79 /* Debug */,
+				8FF6C6E62EA9561800E1BD79 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FF6C6E72EA9561800E1BD79 /* Build configuration list for PBXNativeTarget "Safari Session Viewer Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FF6C6E82EA9561800E1BD79 /* Debug */,
+				8FF6C6E92EA9561800E1BD79 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FF6C6EB2EA9561800E1BD79 /* Build configuration list for PBXNativeTarget "Safari Session Viewer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FF6C6EC2EA9561800E1BD79 /* Debug */,
+				8FF6C6ED2EA9561800E1BD79 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8FF6C6BA2EA9561700E1BD79 /* Project object */;
+}

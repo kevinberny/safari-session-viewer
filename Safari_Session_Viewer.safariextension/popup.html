@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 200px;
+      padding: 10px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #007AFF;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      margin-bottom: 8px;
+    }
+    button:hover {
+      background: #0051D5;
+    }
+    button.danger {
+      background: #FF3B30;
+    }
+    button.danger:hover {
+      background: #D32F2F;
+    }
+  </style>
+</head>
+<body>
+  <button id="showSessions">Show Windows Sessions</button>
+  <button id="restoreSession">Restore Session</button>
+  <button id="closeAllWindows" class="danger">Close All Windows</button>
+  <input type="file" id="sessionFileInput" accept=".json" style="display: none;">
+  <script src="popup.js"></script>
+</body>
+</html>
