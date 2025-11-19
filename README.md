@@ -132,6 +132,10 @@ Safari_Previews/
 
 ## 📚 Documentation
 
+- **📖 Comprehensive Documentation**: See [DOCUMENTATION.md](DOCUMENTATION.md) - Complete guide with examples, API reference, and troubleshooting
+- **⚡ Quick Reference**: See [QUICK_REFERENCE.md](QUICK_REFERENCE.md) - Quick commands and common tasks
+- **💡 Usage Examples**: See [USAGE_EXAMPLES.md](USAGE_EXAMPLES.md) - Real-world scenarios and use cases
+- **📝 Example Scripts**: See [examples/](examples/) - Ready-to-use scripts you can customize
 - **Chrome/Edge**: See `Chrome_Session_Viewer/README.md`
 - **Safari**: See `Safari_Session_Viewer.safariextension/README.md`
 - **Detailed Guide**: See `QUICK_START.md`
